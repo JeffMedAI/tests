@@ -2,23 +2,23 @@
 
 > Rolling latest-only: overwrite in full at each session close, never append.
 > Read at session start, right after PROJECT_MEMORY.md.
-> Written automatically by strategy_daily.ps1 at 19:00 on 2026-12-17, because no
+> Written automatically by strategy_daily.ps1 at 19:00 on 2026-12-18, because no
 > session had rewritten it by hand today. A real session close overwrites this.
 
-Last session date: 2026-12-17 (automated close at 19:00)
+Last session date: 2026-12-18 (automated close at 19:00)
 Closed by: strategy_daily.ps1 (automated)
-Last commit: 039f3d9 memory: morning brief 2026-12-17 07:00
+Last commit: a2af209 memory: morning brief 2026-12-18 07:00
 Branch: main
 
 ## WORK SCOPE
 
-- 039f3d9 memory: morning brief 2026-12-17 07:00
-- 91b069e memory: evening brief 2026-12-16 19:00
+- a2af209 memory: morning brief 2026-12-18 07:00
+- 38f071d memory: evening brief 2026-12-17 19:00
 
 ## WHAT WORKED / WHAT DIDN'T
 
 - Automated close - no human notes for today. Judge the work from the commits
-  above and from docs\sessions\2026-12-17-1800.md.
+  above and from docs\sessions\2026-12-18-1800.md.
 
 ## HOW THE SESSION CLOSED
 
